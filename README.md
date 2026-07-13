@@ -10,7 +10,7 @@ Todo el estado de la aplicación (historial de carreras) se mantiene en memoria 
 
 ## 📦 Repositorio
 
-[Ver repositorio en GitHub](https://github.com/Javiermll)
+[Ver repositorio en GitHub](https://github.com/Javiermll/running_tracker)
 
 ## 🛠️ Stack Tecnológico
 
